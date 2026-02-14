@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Rareza Genética Avanzada</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #e0f7fa, #f0e5ff);
+    padding: 30px;
+    margin: 0;
+  }
+
+  h1 {
+    text-align: center;
+    color: #4a148c;
+    text-shadow: 1px 1px #d1c4e9;
+  }
+
+  form {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .question {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .question:hover {
+    transform: translateY(-3px);
+  }
+
+  label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+    color: #4a148c;
+  }
+
+  select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+  }
+
+  button {
+    display: block;
+    width: 100%;
+    background: #7b1fa2;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-size: 1.1em;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+  }
+
+  button:hover {
+    background: #4a148c;
+  }
+
+  #result {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #fce4ec;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 1.4em;
+    color: #880e4f;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  }
+
+  /* Responsive */
+  @media(max-width: 600px){
+    body { padding: 15px; }
+    .question { padding: 15px; }
+    button { padding: 12px; font-size: 1em; }
+    #result { font-size: 1.2em; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Calculadora Avanzada de Rareza Genética</h1>
+
+<form id="geneticForm">
+  <!-- Preguntas -->
+  <div class="question">
+    <label>1. Color de ojos:</label>
+    <select name="eyes">
+      <option value="0.79">Marrón común (79%)</option>
+      <option value="0.08">Azul (8%)</option>
+      <option value="0.02">Verde (2%)</option>
+      <option value="0.005">Gris o ámbar (0.5%)</option>
+      <option value="0.001">Heterocromía (0.1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>2. Color de cabello:</label>
+    <select name="hair">
+      <option value="0.75">Negro/Castaño (75%)</option>
+      <option value="0.15">Rubio (15%)</option>
+      <option value="0.02">Pelirrojo natural (2%)</option>
+      <option value="0.01">Blanco natural o raro (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>3. Pecas:</label>
+    <select name="freckles">
+      <option value="0.7">No (70%)</option>
+      <option value="0.2">Algunas (20%)</option>
+      <option value="0.05">Muchas (5%)</option>
+      <option value="0.01">Muy pronunciadas/patrón raro (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>4. Tipo de sangre:</label>
+    <select name="blood">
+      <option value="0.37">O+ (37%)</option>
+      <option value="0.34">A+ (34%)</option>
+      <option value="0.08">B+ (8%)</option>
+      <option value="0.03">AB+ o RH- (3%)</option>
+      <option value="0.01">AB- raro (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>5. Dominancia de mano:</label>
+    <select name="handed">
+      <option value="0.9">Diestro (90%)</option>
+      <option value="0.1">Zurdo (10%)</option>
+      <option value="0.01">Ambidiestro raro (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>6. Altura:</label>
+    <select name="height">
+      <option value="0.68">Dentro del promedio (68%)</option>
+      <option value="0.15">Un poco alta o baja (15%)</option>
+      <option value="0.10">Muy alta o baja (10%)</option>
+      <option value="0.02">Extremadamente inusual (2%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>7. Tipo de piel:</label>
+    <select name="skin">
+      <option value="0.5">Tono promedio (50%)</option>
+      <option value="0.3">Poco común (30%)</option>
+      <option value="0.1">Muy rara (10%)</option>
+      <option value="0.02">Albino o extremadamente rara (2%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>8. Cabello rizado/liso:</label>
+    <select name="curl">
+      <option value="0.7">Liso (70%)</option>
+      <option value="0.2">Ondulado (20%)</option>
+      <option value="0.1">Muy rizado (10%)</option>
+      <option value="0.01">Raro (tipo afro extremo) (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>9. Habilidades físicas/genéticas especiales:</label>
+    <select name="special">
+      <option value="0.9">Ninguna especial (90%)</option>
+      <option value="0.2">Doble articulación (20%)</option>
+      <option value="0.1">Dedos extra largos (10%)</option>
+      <option value="0.05">Visión nocturna mejor de lo normal (5%)</option>
+      <option value="0.01">Otra habilidad extremadamente rara (1%)</option>
+    </select>
+  </div>
+
+  <div class="question">
+    <label>10. Otros rasgos interesantes:</label>
+    <select name="other">
+      <option value="0.9">Ninguno (90%)</option>
+      <option value="0.1">Heterocromía de cabello u ojos (10%)</option>
+      <option value="0.05">Mano extra flexible o forma de uñas rara (5%)</option>
+      <option value="0.01">Cualquier rasgo extremadamente raro (1%)</option>
+    </select>
+  </div>
+
+  <button type="button" onclick="calculateRareza()">Calcular rareza genética</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+function calculateRareza() {
+  const form = document.getElementById('geneticForm');
+  const values = [
+    parseFloat(form.eyes.value),
+    parseFloat(form.hair.value),
+    parseFloat(form.freckles.value),
+    parseFloat(form.blood.value),
+    parseFloat(form.handed.value),
+    parseFloat(form.height.value),
+    parseFloat(form.skin.value),
+    parseFloat(form.curl.value),
+    parseFloat(form.special.value),
+    parseFloat(form.other.value)
+  ];
+
+  let probability = 1;
+  for (let v of values) {
+    probability *= v;
+  }
+
+  const percent = (probability * 100).toFixed(8);
+
+  document.getElementById('result').innerHTML =
+    `🧬 Aproximadamente <strong>${percent}%</strong> de la población comparte tus características genéticas.`;
+}
+</script>
+
+</body>
+</html>
